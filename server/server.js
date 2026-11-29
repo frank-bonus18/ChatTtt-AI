@@ -61,7 +61,7 @@ app.post("/upload", (req, res, next) => {
 
 // 生产环境托管前端构建产物
 // extensions: 无后缀访问 /chat 自动命中 chat.html
-const distDir = path.join(__dirname, "..", "web", "dist");
+const distDir = path.join(__dirname, "dist");
 if (fs.existsSync(distDir)) {
   app.use(express.static(distDir, { extensions: ["html"] }));
 }
